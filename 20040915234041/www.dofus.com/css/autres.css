@@ -1,0 +1,40 @@
+/* autres styles */
+img.droite{
+	margin-left: 10px;
+}
+img.gauche{
+	margin-right: 20px; 
+}
+.listeServeurs{
+	float:left;
+	width:140px;
+	margin-bottom : 5px;
+	margin-right : 10px;
+}
+.listeServeurs ul{
+	width:140px;	
+}
+.listeServeurs li {
+	list-style-type: none;
+	margin: 0px;
+	padding: 0 0 0 10px;
+}
+.listeServeurs h4{
+	height : 45px;
+	margin : 0px;
+	padding:0px;
+	font-weight : normal;
+}
+.decalDroite{
+	margin-right :-3px;
+}
+html>body .decalDroite{
+	margin-right: -7px;
+}
+.decalHaut{
+	margin-top: -50px;
+}
+p.avecPhoto{
+width: 270px;	
+}
+
