@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DOFUS - Jeu de role massivement multijoueur sur Internet</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+    <script defer src="assets/js/common.js"></script>
+  </head>
+  <body>
+    <div class="page" data-app data-prefix="../">
+      <div data-header></div>
+      <main class="content-wrap">
+        
+        <div class="centreur">
+        <div class="clear"></div>
+        <div class="general">
+        <div class="clear"></div>
+        <!-- Bandeau du haut contenant le menu en flash-->
+        <div id="main">
+        <div class="columnHome">
+        <div id="hg">
+        <object data="swf/communaute_home.swf" height="197" id="flash" type="application/x-shockwave-flash" width="518">
+        <param name="movie" value="swf/communaute_home.swf"/>
+        <param name="bgcolor" value="#2A2E09"/>
+        <h1>Dofus, rejoignez la communauté !</h1>
+        <img alt="" class="floatR" src="img/home/communaute.jpg"/>
+        </object>
+        <div id="abo">
+        <img alt="Abonnez vous à Dofus" src="img/home/titre_abo.gif"/>
+        <p>L'abonnement à Dofus vous permet de profiter pleinement de <strong>toutes les fonctionnalités</strong> du jeu.</p>
+        <a href="index.php?page=abonnement"><img alt="5 euros par mois" class="center" src="img/home/crabe.jpg"/></a>
+        <a class="floatR" href="index.php?page=abonnement">* S'abonner *</a>
+        </div>
+        </div>
+        <div id="bg">
+        <div id="jouer">
+        <h1><a href="../../20040915233858/www.dofus.com/index__QUERY__page_jouer.html"><img alt="Jouer directement" src="img/home/titre_jouer.gif" title="Jouer directement"/></a></h1>
+        <img alt="" class="vign" src="img/home/vignette_jeu.gif"/>
+        <p><strong>41864 inscrits à Dofus</strong></p>
+        <!--<p>Actuellement 1500 joueurs connect&eacute;s sur Dofus.</p>-->
+        <p></p><p></p>
+        <a class="floatR" href="../../20040915233858/www.dofus.com/index__QUERY__page_jouer.html">* Jouer à Dofus *</a>
+        <hr class="clear hidden"/>
+        </div>
+        <div id="ami">
+        <h1><img alt="Recommander Dofus à un ami" src="img/home/titre_ami.gif"/></h1>
+        <form action="index.php?page=sendToFriend" method="post">
+        <label for="email_ami">Son email</label>
+        <input class="textfield" name="email_ami" type="text" value="son email"/>
+        <input class="valider noborder" name="valider" type="submit" value="ok"/>
+        </form>
+        <hr class="clear hidden"/>
+        </div>
+        <div id="sond">
+        <h1><img alt="Sondage" src="img/home/titre_sond.gif"/></h1>
+        <form action="?page=accueil" method="get" name="sondage"><h2>Quelle nouveauté voulez-vous prochainement ?</h2><span class="label">Le jeu de cartes </span><input name="choix_vote" type="radio" value="1"/><br/><span class="label">L'élevage et les montures </span><input name="choix_vote" type="radio" value="2"/><br/><span class="label">Création de guildes </span><input name="choix_vote" type="radio" value="3"/><br/>
+        <input class="voter noborder" name="submit" type="submit" value="voter"/>
+        <input name="NumSondage" type="hidden" value="1"/>
+        </form>
+        <hr class="hidden"/>
+        <p><a class="floatR" href="index__QUERY__page_news_contenu_sondage_display_NumSondage_1.html">* En savoir plus *</a></p> </div>
+        <div id="bassond"></div>
+        <hr class="clear hidden"/>
+        </div>
+        <div id="bm">
+        <div id="new">
+        <h1><a href="../../20040915234132/www.dofus.com/index__QUERY__page_news.html"><img alt="News" src="img/home/titre_new.gif" title="News"/></a></h1>
+        <h2>27/08/2004</h2>
+        <p><a href="index__QUERY__page_news_rubrique_news_contenu_news_display_idnews_122.html">Mise à jour de la présentation des sorts sur le site</a></p>
+        <h2>25/08/2004</h2>
+        <p><a href="index__QUERY__page_news_rubrique_news_contenu_news_display_idnews_121.html">Mise à jour du serveur de Jeu</a></p>
+        <h2>23/08/2004</h2>
+        <p><a href="index__QUERY__page_news_rubrique_news_contenu_news_display_idnews_120.html">La version 1 de DOFUS est sortie... tous à vos postes !!!</a></p>
+        <h2>23/08/2004</h2>
+        <p><a href="index__QUERY__page_news_rubrique_news_contenu_news_display_idnews_119.html">La version complète de Dofus gratuite durant 7 jours</a></p>
+        <hr class="clear hidden"/>
+        </div>
+        <script>
+        			function wopen(w, h)
+        			{
+        				var ww = w + 30;
+        				var hh = h + 60;
+        				window.open('pages/decouvrir/demo.php','popdemo','scrollbars=no,width='+ww+',height='+hh+',statusbar=no,menubar=no,toolbar=no,resizable=yes,top=0,left=0');
+        			}
+        			</script>
+        <div id="savoir">
+        <h1><img alt="Tout savoir sur le jeu Dofus" src="img/home/titre_savoir.gif"/></h1>
+        <img alt="" class="vign" src="img/home/vases.gif"/>
+        <p><a class="floatR" href="../../20040915234329/www.dofus.com/index__QUERY__page_decouvrir_rubrique_presentation_contenu_presentation.html">* Le guide de l'utilisateur *</a></p>
+        <p><a class="floatR" href="javascript:wopen(800, 600);">* Didacticiel du jeu *</a></p>
+        <hr class="clear hidden"/>
+        </div>
+        </div>
+        <div id="bd">
+        <div id="proch">
+        <h1><img alt="Prochainement sur Dofus" src="img/home/titre_proch.gif" title="Prochainement sur Dofus"/></h1>
+        <ul>
+        <li><strong>La « Nouveauté » </strong>que vous aurez choisie </li>
+        <li><strong>L'île des Wabbits</strong> - Vous allez pouvoir les déterrer de leurs terriers<strong></strong></li>
+        <li><strong>L'île de Moon</strong> - Jungle tropicale et crustacés</li>
+        </ul><br/>
+        <p>Avec bien sûr de nouvelles quêtes, de nouveaux monstres et de nouveaux objets.</p>
+        <a class="floatR" href="../../20040915234041/www.dofus.com/index__QUERY__page_news_rubrique_evolutions_contenu_evolutions.php">* En savoir plus *</a>
+        <hr class="clear hidden"/>
+        </div>
+        <div id="comptoir">
+        <h1>Le comptoir</h1>
+        <!--<p><a href="index.php?page=comptoir">Acheter les T-shirts Dofus !</a></p>
+        			<a href="index.php?page=comptoir"><img src="img/home/comptoir.gif" alt="" title="Acheter les T-shirts Dofus !"/></a>
+        			-->
+        <object data="img/home/comptoir.swf" height="211" id="comptoir" type="application/x-shockwave-flash" width="242">
+        <param name="movie" value="img/home/comptoir.swf"/>
+        <param name="bgcolor" value="#2A2E09"/>
+        </object>
+        <hr class="clear hidden"/>
+        </div>
+        </div>
+        </div>
+        <script src="js/log.js"></script>
+        <script>
+        		DoStats("accueil_accueil", "accueil");
+        	</script>
+        <div class="clear"></div>
+        </div>
+        <div id="bottomHome">
+        </div>
+        <div class="clear"></div>
+        </div>
+        <div class="clear"></div>
+        </div>
+      </main>
+      <div data-footer></div>
+    </div>
+  </body>
+</html>
