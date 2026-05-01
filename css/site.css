@@ -1102,3 +1102,10 @@ float: left;
 margin: 0px;
 }
 
+
+/* Hide Ruffle branding/overlays for embedded legacy SWF content. */
+ruffle-player .logo,
+ruffle-player .play-button,
+ruffle-player .unmute-overlay {
+	display: none !important;
+}
