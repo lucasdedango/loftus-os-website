@@ -1,1 +1,0 @@
-function DoStats(p, h) {}
